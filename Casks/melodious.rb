@@ -1,9 +1,9 @@
 cask "melodious" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.5.0"
-  sha256 arm:   "6d388e0f1284fa6485d1ffe394920153aafdbc69cdd889dbbc5972bb35e98649",
-         intel: "22e73a825c8b63290aa61ba80a34a5bd3deb4de1512409e648c324e08ec72346"
+  version "2.6.0"
+  sha256 arm:   "eeee7a024cafcdc7a265682c69d6f26cf0ba5f9f9f78372b7666815550af2e79",
+         intel: "db3bf15c936b57b53f13de7b823e74272078c911f3c518516dca6dd853c8c829"
 
   url "https://github.com/schlambos/harmony-hub-control/releases/download/v#{version}/Melodious-#{version}-#{arch}.dmg"
   name "Melodious"
